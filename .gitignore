@@ -1,12 +1,43 @@
-.venv
-.DS_Store
+__pycache__/
+*.pyc
+.venv/
 
-# dados derivados: gerados por src/preprocess.py a partir de data/raw/
-# data/raw/ FICA versionado, para quem clonar conseguir rodar o preprocess
-data/processed/
+# A estrutura de pastas e versionada (pelos .gitkeep), o conteudo nao:
+# dataset, checkpoint e saida de execucao nao entram no repositorio.
+data/raw/*
+data/interim/*
+data/processed/*
+runs/*
+val/*
+!**/.gitkeep
+!data/raw/README.md
 
-# saidas de treino e pesos
-weights/
+# Excecao: as duas runs de deteccao entregues prontas. Sao os modelos treinados
+# com o PolypDB somado ao Kvasir-SEG, que sao os melhores do projeto fora do
+# hospital de origem. Vao versionadas para que a inferencia do README rode sem
+# precisar refazer o treino.
+!runs/unet-det/
+!runs/unet-det/**
+!runs/yolo-det/
+!runs/yolo-det/**
+
+# Classificacao: as duas variantes de dado, nos dois modelos. A "bkai" treinou
+# so com a BKAI NeoPolyp; a "kumc" com o KUMC inteiro somado por pseudo-mascara.
+!runs/resnet-cls-bkai/
+!runs/resnet-cls-bkai/**
+!runs/yolo-cls-bkai/
+!runs/yolo-cls-bkai/**
+!runs/resnet-cls-kumc/
+!runs/resnet-cls-kumc/**
+!runs/yolo-cls-kumc/
+!runs/yolo-cls-kumc/**
+
+# pesos baixados pelo ultralytics (yolo11s-seg.pt, sam2.1_b.pt)
 *.pt
-
-data/raw/hyperkvasir/
+# ...menos os pesos das runs entregues
+!runs/unet-det/weights/best.pt
+!runs/yolo-det/weights/best.pt
+!runs/resnet-cls-bkai/weights/best.pt
+!runs/yolo-cls-bkai/weights/best.pt
+!runs/resnet-cls-kumc/weights/best.pt
+!runs/yolo-cls-kumc/weights/best.pt

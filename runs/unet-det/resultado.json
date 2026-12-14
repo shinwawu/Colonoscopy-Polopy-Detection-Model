@@ -1,0 +1,54 @@
+{
+  "nome": "unet-deteccao-ampliada",
+  "data": "2026-11-23T03:14:56",
+  "config": {
+    "modelo": "unet",
+    "base": 32,
+    "imgsz": 384,
+    "batch": 8,
+    "epocas_solicitadas": 100,
+    "lr": 0.001,
+    "seed": 42,
+    "patience": 25,
+    "peso_fp": 1.0,
+    "criterio_selecao": "dice - peso_fp * fp_fundos",
+    "workers": 4,
+    "drop_last": {
+      "train": true,
+      "val": false,
+      "test": false
+    },
+    "device": "cuda:0",
+    "amp": true,
+    "limiar": 0.5,
+    "area_minima": 500,
+    "media": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "desvio": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ],
+    "torch": "2.14.0+cu130",
+    "dados": "data/processed/deteccao",
+    "split_manifest_sha256": "e58bdd27d55b8e2b31aa66dc19b88cde1d86c95491f5ee055d23841c67692e6f",
+    "epocas": 100,
+    "melhor_epoca": 75,
+    "split": "test",
+    "pesos": "runs/unet-det/weights/best.pt"
+  },
+  "metricas": {
+    "dice": 0.8934160012925446,
+    "iou": 0.8238343510067141,
+    "fp_fundos": 0.0891089108910891,
+    "perda": 0.12039544401117243,
+    "n_positivos": 100,
+    "n_fundos": 101
+  },
+  "val_melhor_criterio": 0.8287236216489461,
+  "val_dice_na_melhor_epoca": 0.8782285721439956,
+  "val_fp_fundos_na_melhor_epoca": 0.04950495049504951
+}

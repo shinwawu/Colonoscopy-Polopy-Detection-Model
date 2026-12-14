@@ -1,0 +1,1211 @@
+[
+  {
+    "epoca": 1,
+    "perda_treino": 0.6060472544591138,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.22671762124232633,
+    "mediana_dice_nao_neoplasico": 0.0,
+    "iou_nao_neoplasico": 0.17118945496420077,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7354849587793123,
+    "mediana_dice_neoplasico": 0.821737833947294,
+    "iou_neoplasico": 0.6185749169394846,
+    "dice_macro": 0.4811012900108193,
+    "iou_macro": 0.3948821859518427,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7727272727272727,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 15,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 4,
+        "neoplasico": 58,
+        "nada": 1
+      }
+    },
+    "perda": 0.4821115227845999
+  },
+  {
+    "epoca": 2,
+    "perda_treino": 0.4844313662522917,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.363651585064286,
+    "mediana_dice_nao_neoplasico": 0.34882404716130727,
+    "iou_nao_neoplasico": 0.2726830559135299,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6255770861101426,
+    "mediana_dice_neoplasico": 0.7968310440585682,
+    "iou_neoplasico": 0.5466579617304705,
+    "dice_macro": 0.49461433558721435,
+    "iou_macro": 0.40967050882200023,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7613636363636364,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 15,
+        "neoplasico": 48,
+        "nada": 0
+      }
+    },
+    "perda": 0.5073628929945139
+  },
+  {
+    "epoca": 3,
+    "perda_treino": 0.4499787099801811,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.42067070653826716,
+    "mediana_dice_nao_neoplasico": 0.4516956044309468,
+    "iou_nao_neoplasico": 0.32617337734002566,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7909200866112563,
+    "mediana_dice_neoplasico": 0.8732030420162318,
+    "iou_neoplasico": 0.7061054520089928,
+    "dice_macro": 0.6057953965747618,
+    "iou_macro": 0.5161394146745092,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7954545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 15,
+        "neoplasico": 10,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 8,
+        "neoplasico": 55,
+        "nada": 0
+      }
+    },
+    "perda": 0.4257996311554542
+  },
+  {
+    "epoca": 4,
+    "perda_treino": 0.41440422007232713,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.44929728564173704,
+    "mediana_dice_nao_neoplasico": 0.5480372279097354,
+    "iou_nao_neoplasico": 0.35050160506944134,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6796311919533117,
+    "mediana_dice_neoplasico": 0.8315695791577457,
+    "iou_neoplasico": 0.5922519330569975,
+    "dice_macro": 0.5644642387975244,
+    "iou_macro": 0.47137676906321946,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7386363636363636,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 15,
+        "neoplasico": 10,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 12,
+        "neoplasico": 50,
+        "nada": 1
+      }
+    },
+    "perda": 0.46298519235390884
+  },
+  {
+    "epoca": 5,
+    "perda_treino": 0.39991151527234703,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.6292434849832127,
+    "mediana_dice_nao_neoplasico": 0.7038571468418109,
+    "iou_nao_neoplasico": 0.5218569390281701,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.43759327758316435,
+    "mediana_dice_neoplasico": 0.5217210693722684,
+    "iou_neoplasico": 0.3445044299686831,
+    "dice_macro": 0.5334183812831885,
+    "iou_macro": 0.4331806844984266,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.6704545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 24,
+        "neoplasico": 1,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 27,
+        "neoplasico": 35,
+        "nada": 1
+      }
+    },
+    "perda": 0.5021096880619342
+  },
+  {
+    "epoca": 6,
+    "perda_treino": 0.3907287593480128,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5395882959755501,
+    "mediana_dice_nao_neoplasico": 0.586341999989735,
+    "iou_nao_neoplasico": 0.4241206167464865,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.41139963658061784,
+    "mediana_dice_neoplasico": 0.36005415912872507,
+    "iou_neoplasico": 0.3548514192030705,
+    "dice_macro": 0.475493966278084,
+    "iou_macro": 0.3894860179747785,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.5909090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 24,
+        "neoplasico": 1,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 35,
+        "neoplasico": 28,
+        "nada": 0
+      }
+    },
+    "perda": 0.6298657220143539
+  },
+  {
+    "epoca": 7,
+    "perda_treino": 0.3664046844859032,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.4870014511810432,
+    "mediana_dice_nao_neoplasico": 0.5934817666394785,
+    "iou_nao_neoplasico": 0.4105011765215622,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.8138330311275713,
+    "mediana_dice_neoplasico": 0.9058499024504123,
+    "iou_neoplasico": 0.7399503795522139,
+    "dice_macro": 0.6504172411543072,
+    "iou_macro": 0.575225778036888,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8522727272727273,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 17,
+        "neoplasico": 8,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 4,
+        "neoplasico": 58,
+        "nada": 1
+      }
+    },
+    "perda": 0.4083027954284961
+  },
+  {
+    "epoca": 8,
+    "perda_treino": 0.36600268247780526,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5776529818473833,
+    "mediana_dice_nao_neoplasico": 0.7328170511453538,
+    "iou_nao_neoplasico": 0.4799584450266782,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.687070895172305,
+    "mediana_dice_neoplasico": 0.9042032367926236,
+    "iou_neoplasico": 0.619177531837974,
+    "dice_macro": 0.6323619385098442,
+    "iou_macro": 0.5495679884323261,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7727272727272727,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 12,
+        "neoplasico": 48,
+        "nada": 3
+      }
+    },
+    "perda": 0.44855875693834746
+  },
+  {
+    "epoca": 9,
+    "perda_treino": 0.33912926694010476,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.31685230619171467,
+    "mediana_dice_nao_neoplasico": 0.1825589327903039,
+    "iou_nao_neoplasico": 0.2418789007361413,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7205343205878822,
+    "mediana_dice_neoplasico": 0.854200178105082,
+    "iou_neoplasico": 0.6224566782031368,
+    "dice_macro": 0.5186933133897984,
+    "iou_macro": 0.432167789469639,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7954545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 12,
+        "neoplasico": 13,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 5,
+        "neoplasico": 58,
+        "nada": 0
+      }
+    },
+    "perda": 0.5005662853901203
+  },
+  {
+    "epoca": 10,
+    "perda_treino": 0.37935787610187655,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5798755648772818,
+    "mediana_dice_nao_neoplasico": 0.574594944396383,
+    "iou_nao_neoplasico": 0.45957402216978666,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.3502736468794996,
+    "mediana_dice_neoplasico": 0.23113515692938602,
+    "iou_neoplasico": 0.2657675868670506,
+    "dice_macro": 0.46507460587839067,
+    "iou_macro": 0.3626708045184186,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.4659090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 24,
+        "neoplasico": 1,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 46,
+        "neoplasico": 17,
+        "nada": 0
+      }
+    },
+    "perda": 0.641657483119231
+  },
+  {
+    "epoca": 11,
+    "perda_treino": 0.3592279407249135,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.42841524153778315,
+    "mediana_dice_nao_neoplasico": 0.5152270785191604,
+    "iou_nao_neoplasico": 0.35137051579341144,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.8642194316778714,
+    "mediana_dice_neoplasico": 0.9142047642725915,
+    "iou_neoplasico": 0.7911165433297261,
+    "dice_macro": 0.6463173366078273,
+    "iou_macro": 0.5712435295615688,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 13,
+        "neoplasico": 12,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 2,
+        "neoplasico": 61,
+        "nada": 0
+      }
+    },
+    "perda": 0.38097880436823917
+  },
+  {
+    "epoca": 12,
+    "perda_treino": 0.3336911546956202,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5799877185699025,
+    "mediana_dice_nao_neoplasico": 0.6526127345783015,
+    "iou_nao_neoplasico": 0.4846508053309926,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7049539029787413,
+    "mediana_dice_neoplasico": 0.8842455678265464,
+    "iou_neoplasico": 0.6385691868687,
+    "dice_macro": 0.6424708107743219,
+    "iou_macro": 0.5616099960998463,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 11,
+        "neoplasico": 52,
+        "nada": 0
+      }
+    },
+    "perda": 0.46757880540994495
+  },
+  {
+    "epoca": 13,
+    "perda_treino": 0.2728151378642981,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5306761804211579,
+    "mediana_dice_nao_neoplasico": 0.6684030291846244,
+    "iou_nao_neoplasico": 0.45088772321824805,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6248279378376574,
+    "mediana_dice_neoplasico": 0.8460737787557172,
+    "iou_neoplasico": 0.5569965448214309,
+    "dice_macro": 0.5777520591294076,
+    "iou_macro": 0.5039421340198394,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7954545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 21,
+        "neoplasico": 4,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 14,
+        "neoplasico": 49,
+        "nada": 0
+      }
+    },
+    "perda": 0.5775189984303254
+  },
+  {
+    "epoca": 14,
+    "perda_treino": 0.2854793174251629,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.542857752927015,
+    "mediana_dice_nao_neoplasico": 0.6563122314289571,
+    "iou_nao_neoplasico": 0.44919343627756164,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.8239832582948339,
+    "mediana_dice_neoplasico": 0.9208845614526262,
+    "iou_neoplasico": 0.7561725417488168,
+    "dice_macro": 0.6834205056109244,
+    "iou_macro": 0.6026829890131892,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8863636363636364,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 4,
+        "neoplasico": 59,
+        "nada": 0
+      }
+    },
+    "perda": 0.4013510048389435
+  },
+  {
+    "epoca": 15,
+    "perda_treino": 0.27639320492744446,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.6105412787844277,
+    "mediana_dice_nao_neoplasico": 0.7099767705092265,
+    "iou_nao_neoplasico": 0.5130268355029626,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6253097572218881,
+    "mediana_dice_neoplasico": 0.8987706269807437,
+    "iou_neoplasico": 0.5702721834689389,
+    "dice_macro": 0.6179255180031579,
+    "iou_macro": 0.5416495094859508,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7840909090909091,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 16,
+        "neoplasico": 47,
+        "nada": 0
+      }
+    },
+    "perda": 0.5375550790474966
+  },
+  {
+    "epoca": 16,
+    "perda_treino": 0.29657814931717646,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5895465729372704,
+    "mediana_dice_nao_neoplasico": 0.7120957658802437,
+    "iou_nao_neoplasico": 0.49319171493622777,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6510284002656518,
+    "mediana_dice_neoplasico": 0.8788128937560189,
+    "iou_neoplasico": 0.5939681279275661,
+    "dice_macro": 0.6202874866014612,
+    "iou_macro": 0.5435799214318969,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7954545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 13,
+        "neoplasico": 48,
+        "nada": 2
+      }
+    },
+    "perda": 0.5572624309704854
+  },
+  {
+    "epoca": 17,
+    "perda_treino": 0.2676883303815392,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5708530401728298,
+    "mediana_dice_nao_neoplasico": 0.7370150313162205,
+    "iou_nao_neoplasico": 0.48229619626300024,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7607659274847722,
+    "mediana_dice_neoplasico": 0.9065015209144983,
+    "iou_neoplasico": 0.6943663535912389,
+    "dice_macro": 0.665809483828801,
+    "iou_macro": 0.5883312749271196,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 8,
+        "neoplasico": 55,
+        "nada": 0
+      }
+    },
+    "perda": 0.43192172050476074
+  },
+  {
+    "epoca": 18,
+    "perda_treino": 0.24881114791722814,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5895747712821062,
+    "mediana_dice_nao_neoplasico": 0.7298153287801035,
+    "iou_nao_neoplasico": 0.5066848962685924,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6519488058324269,
+    "mediana_dice_neoplasico": 0.8728094702447908,
+    "iou_neoplasico": 0.5829432069179594,
+    "dice_macro": 0.6207617885572665,
+    "iou_macro": 0.5448140515932759,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8068181818181818,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 11,
+        "neoplasico": 51,
+        "nada": 1
+      }
+    },
+    "perda": 0.5222252240547767
+  },
+  {
+    "epoca": 19,
+    "perda_treino": 0.21051981530276834,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5172930474882523,
+    "mediana_dice_nao_neoplasico": 0.6258496972865948,
+    "iou_nao_neoplasico": 0.45037327520547304,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7075170827761391,
+    "mediana_dice_neoplasico": 0.9106731708585614,
+    "iou_neoplasico": 0.6493079037831195,
+    "dice_macro": 0.6124050651321957,
+    "iou_macro": 0.5498405894942963,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8068181818181818,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 51,
+        "nada": 2
+      }
+    },
+    "perda": 0.5554828219688855
+  },
+  {
+    "epoca": 20,
+    "perda_treino": 0.22005985850456414,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.49605150820485666,
+    "mediana_dice_nao_neoplasico": 0.6811709727687316,
+    "iou_nao_neoplasico": 0.43492058959196445,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7204804681812931,
+    "mediana_dice_neoplasico": 0.9001516919186066,
+    "iou_neoplasico": 0.6558625182592371,
+    "dice_macro": 0.6082659881930749,
+    "iou_macro": 0.5453915539256008,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 52,
+        "nada": 1
+      }
+    },
+    "perda": 0.4937465809858762
+  },
+  {
+    "epoca": 21,
+    "perda_treino": 0.17802965588820208,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.453906528897313,
+    "mediana_dice_nao_neoplasico": 0.5518457461003629,
+    "iou_nao_neoplasico": 0.37724098486295093,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7834813747717458,
+    "mediana_dice_neoplasico": 0.9353134232584255,
+    "iou_neoplasico": 0.7290203247343406,
+    "dice_macro": 0.6186939518345294,
+    "iou_macro": 0.5531306547986458,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 17,
+        "neoplasico": 8,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 6,
+        "neoplasico": 57,
+        "nada": 0
+      }
+    },
+    "perda": 0.44108597475748795
+  },
+  {
+    "epoca": 22,
+    "perda_treino": 0.18375973106854282,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.49557199895992027,
+    "mediana_dice_nao_neoplasico": 0.5148229869259648,
+    "iou_nao_neoplasico": 0.4170309986827096,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7120600034775835,
+    "mediana_dice_neoplasico": 0.8949223808130595,
+    "iou_neoplasico": 0.6532681623048917,
+    "dice_macro": 0.6038160012187519,
+    "iou_macro": 0.5351495804938007,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 21,
+        "neoplasico": 4,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 53,
+        "nada": 0
+      }
+    },
+    "perda": 0.43465068821723646
+  },
+  {
+    "epoca": 23,
+    "perda_treino": 0.15726349259590267,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5879614754926678,
+    "mediana_dice_nao_neoplasico": 0.7296194454200904,
+    "iou_nao_neoplasico": 0.5078520737639309,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.5010962701936155,
+    "mediana_dice_neoplasico": 0.582813019464719,
+    "iou_neoplasico": 0.40417788188795606,
+    "dice_macro": 0.5445288728431417,
+    "iou_macro": 0.45601497782594347,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 11,
+        "neoplasico": 50,
+        "nada": 2
+      }
+    },
+    "perda": 0.6902014062954829
+  },
+  {
+    "epoca": 24,
+    "perda_treino": 0.1508356797847019,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5828320010056395,
+    "mediana_dice_nao_neoplasico": 0.7056593301845608,
+    "iou_nao_neoplasico": 0.5082854547909621,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6856464873329948,
+    "mediana_dice_neoplasico": 0.9234944251689363,
+    "iou_neoplasico": 0.6315980187843803,
+    "dice_macro": 0.6342392441693172,
+    "iou_macro": 0.5699417367876711,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7954545454545454,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 13,
+        "neoplasico": 48,
+        "nada": 2
+      }
+    },
+    "perda": 0.5162316480508218
+  },
+  {
+    "epoca": 25,
+    "perda_treino": 0.14382315761629183,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.6172726890295375,
+    "mediana_dice_nao_neoplasico": 0.7710398644514862,
+    "iou_nao_neoplasico": 0.5431600765317031,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7262972154339922,
+    "mediana_dice_neoplasico": 0.9107676909351823,
+    "iou_neoplasico": 0.6668445673420584,
+    "dice_macro": 0.6717849522317648,
+    "iou_macro": 0.6050023219368807,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8522727272727273,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 9,
+        "neoplasico": 53,
+        "nada": 1
+      }
+    },
+    "perda": 0.3884657896482028
+  },
+  {
+    "epoca": 26,
+    "perda_treino": 0.11713509222456983,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5915362815516216,
+    "mediana_dice_nao_neoplasico": 0.7185637078228451,
+    "iou_nao_neoplasico": 0.5055998830610734,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6542603376095117,
+    "mediana_dice_neoplasico": 0.9003120359230786,
+    "iou_neoplasico": 0.5982294862267103,
+    "dice_macro": 0.6228983095805667,
+    "iou_macro": 0.5519146846438918,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7840909090909091,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 22,
+        "neoplasico": 3,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 16,
+        "neoplasico": 47,
+        "nada": 0
+      }
+    },
+    "perda": 0.44584710093644947
+  },
+  {
+    "epoca": 27,
+    "perda_treino": 0.14839164872363114,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5252104988492853,
+    "mediana_dice_nao_neoplasico": 0.7955046239392563,
+    "iou_nao_neoplasico": 0.4737969191498131,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.8051488303021113,
+    "mediana_dice_neoplasico": 0.9328105537757658,
+    "iou_neoplasico": 0.7487361311661903,
+    "dice_macro": 0.6651796645756982,
+    "iou_macro": 0.6112665251580017,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 8,
+        "neoplasico": 55,
+        "nada": 0
+      }
+    },
+    "perda": 0.39421715300816756
+  },
+  {
+    "epoca": 28,
+    "perda_treino": 0.11201445209040384,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5595087018313774,
+    "mediana_dice_nao_neoplasico": 0.7345930098084724,
+    "iou_nao_neoplasico": 0.4795472144838544,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7044647609221107,
+    "mediana_dice_neoplasico": 0.9332130955562307,
+    "iou_neoplasico": 0.6596997692005552,
+    "dice_macro": 0.631986731376744,
+    "iou_macro": 0.5696234918422047,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7840909090909091,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 21,
+        "neoplasico": 4,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 14,
+        "neoplasico": 48,
+        "nada": 1
+      }
+    },
+    "perda": 0.4851433921318788
+  },
+  {
+    "epoca": 29,
+    "perda_treino": 0.11922557433699346,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.4450144696641174,
+    "mediana_dice_nao_neoplasico": 0.5018913459024464,
+    "iou_nao_neoplasico": 0.38559240048614307,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.8363406524450981,
+    "mediana_dice_neoplasico": 0.9124981297989097,
+    "iou_neoplasico": 0.7616597161178386,
+    "dice_macro": 0.6406775610546078,
+    "iou_macro": 0.5736260583019908,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.875,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 17,
+        "neoplasico": 8,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 2,
+        "neoplasico": 60,
+        "nada": 1
+      }
+    },
+    "perda": 0.34099181111042315
+  },
+  {
+    "epoca": 30,
+    "perda_treino": 0.1286635010200701,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.48488687431797506,
+    "mediana_dice_nao_neoplasico": 0.6014303680291682,
+    "iou_nao_neoplasico": 0.4224122017534013,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7379104829305565,
+    "mediana_dice_neoplasico": 0.9219307008289819,
+    "iou_neoplasico": 0.6859199927029968,
+    "dice_macro": 0.6113986786242658,
+    "iou_macro": 0.554166097228199,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 8,
+        "neoplasico": 54,
+        "nada": 1
+      }
+    },
+    "perda": 0.46947718927493465
+  },
+  {
+    "epoca": 31,
+    "perda_treino": 0.12804416043885575,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5328514570168916,
+    "mediana_dice_nao_neoplasico": 0.672402560513099,
+    "iou_nao_neoplasico": 0.46018722232754894,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6807262590766036,
+    "mediana_dice_neoplasico": 0.9107187475754389,
+    "iou_neoplasico": 0.629283473019464,
+    "dice_macro": 0.6067888580467475,
+    "iou_macro": 0.5447353476735064,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7840909090909091,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 21,
+        "neoplasico": 4,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 14,
+        "neoplasico": 48,
+        "nada": 1
+      }
+    },
+    "perda": 0.45232359491861784
+  },
+  {
+    "epoca": 32,
+    "perda_treino": 0.1210750714656274,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5361580206696503,
+    "mediana_dice_nao_neoplasico": 0.6559404448519577,
+    "iou_nao_neoplasico": 0.4668253787695061,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.709593951632028,
+    "mediana_dice_neoplasico": 0.9170501422750084,
+    "iou_neoplasico": 0.6577215346162801,
+    "dice_macro": 0.6228759861508392,
+    "iou_macro": 0.5622734566928931,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 52,
+        "nada": 1
+      }
+    },
+    "perda": 0.49276624849209416
+  },
+  {
+    "epoca": 33,
+    "perda_treino": 0.0961867297175014,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.518915507594683,
+    "mediana_dice_nao_neoplasico": 0.7577594996765429,
+    "iou_nao_neoplasico": 0.45749207023088745,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.6623226668392462,
+    "mediana_dice_neoplasico": 0.9007292128583595,
+    "iou_neoplasico": 0.6160337845924535,
+    "dice_macro": 0.5906190872169645,
+    "iou_macro": 0.5367629274116705,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.7386363636363636,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 18,
+        "neoplasico": 6,
+        "nada": 1
+      },
+      "neoplasico": {
+        "nao_neoplasico": 15,
+        "neoplasico": 47,
+        "nada": 1
+      }
+    },
+    "perda": 0.6114477125497965
+  },
+  {
+    "epoca": 34,
+    "perda_treino": 0.09800869664236618,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5358475676008376,
+    "mediana_dice_nao_neoplasico": 0.6567703647584324,
+    "iou_nao_neoplasico": 0.4597376325769808,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7828853153158292,
+    "mediana_dice_neoplasico": 0.9242532179495593,
+    "iou_neoplasico": 0.7225471527683122,
+    "dice_macro": 0.6593664414583333,
+    "iou_macro": 0.5911423926726465,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8522727272727273,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 6,
+        "neoplasico": 56,
+        "nada": 1
+      }
+    },
+    "perda": 0.41280357195780826
+  },
+  {
+    "epoca": 35,
+    "perda_treino": 0.09344411952195654,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5134977371041829,
+    "mediana_dice_nao_neoplasico": 0.5837718539581503,
+    "iou_nao_neoplasico": 0.445786639205749,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7244135828664175,
+    "mediana_dice_neoplasico": 0.924042873487166,
+    "iou_neoplasico": 0.6765048406691134,
+    "dice_macro": 0.6189556599853002,
+    "iou_macro": 0.5611457399374312,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 20,
+        "neoplasico": 5,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 10,
+        "neoplasico": 52,
+        "nada": 1
+      }
+    },
+    "perda": 0.4715345427393913
+  },
+  {
+    "epoca": 36,
+    "perda_treino": 0.11863305000884897,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5154821061733278,
+    "mediana_dice_nao_neoplasico": 0.6488128665439894,
+    "iou_nao_neoplasico": 0.447211790644617,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7652031197788394,
+    "mediana_dice_neoplasico": 0.9377796744593362,
+    "iou_neoplasico": 0.7144612780627828,
+    "dice_macro": 0.6403426129760836,
+    "iou_macro": 0.5808365343536999,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8295454545454546,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 8,
+        "neoplasico": 54,
+        "nada": 1
+      }
+    },
+    "perda": 0.4516676859213756
+  },
+  {
+    "epoca": 37,
+    "perda_treino": 0.09548724623052937,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.5297326352159138,
+    "mediana_dice_nao_neoplasico": 0.6798172623338143,
+    "iou_nao_neoplasico": 0.46093376557084953,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7733037042774938,
+    "mediana_dice_neoplasico": 0.9378232600734758,
+    "iou_neoplasico": 0.7245920117746075,
+    "dice_macro": 0.6515181697467038,
+    "iou_macro": 0.5927628886727285,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8409090909090909,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 7,
+        "neoplasico": 55,
+        "nada": 1
+      }
+    },
+    "perda": 0.4995426604380974
+  },
+  {
+    "epoca": 38,
+    "perda_treino": 0.09719854148377659,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.49349193274003855,
+    "mediana_dice_nao_neoplasico": 0.6521762024996511,
+    "iou_nao_neoplasico": 0.43793393130666947,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7526782825982076,
+    "mediana_dice_neoplasico": 0.9254953661464014,
+    "iou_neoplasico": 0.6965771070035655,
+    "dice_macro": 0.6230851076691231,
+    "iou_macro": 0.5672555191551174,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 19,
+        "neoplasico": 6,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 9,
+        "neoplasico": 53,
+        "nada": 1
+      }
+    },
+    "perda": 0.5191837239723939
+  },
+  {
+    "epoca": 39,
+    "perda_treino": 0.10985678500810246,
+    "n_imagens": 101,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.4835754991405556,
+    "mediana_dice_nao_neoplasico": 0.650439994908216,
+    "iou_nao_neoplasico": 0.4258101664331181,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.7822707337782965,
+    "mediana_dice_neoplasico": 0.9337066531906646,
+    "iou_neoplasico": 0.730048952264106,
+    "dice_macro": 0.632923116459426,
+    "iou_macro": 0.577929559348612,
+    "n_classe_unica": 88,
+    "n_duas_classes": 13,
+    "acuracia_classe": 0.8181818181818182,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 17,
+        "neoplasico": 8,
+        "nada": 0
+      },
+      "neoplasico": {
+        "nao_neoplasico": 7,
+        "neoplasico": 55,
+        "nada": 1
+      }
+    },
+    "perda": 0.5410800897158109
+  }
+]

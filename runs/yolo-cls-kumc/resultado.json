@@ -1,0 +1,47 @@
+{
+  "nome": "yolo-classificacao-ampliada",
+  "data": "2026-11-24T01:01:29",
+  "config": {
+    "modelo": "yolo11s-seg.pt",
+    "classes": [
+      "non-neoplastic",
+      "neoplastic"
+    ],
+    "epocas_solicitadas": 100,
+    "imgsz": 640,
+    "batch": 8,
+    "device": "cuda:0",
+    "amp": true,
+    "workers": 4,
+    "cache": "off",
+    "seed": 42,
+    "split_manifest_sha256": "62ce7bd58b374c7b6816f36cbf77c2c1907aea4ae5e4df27ac64f1118b66391e",
+    "split": "test",
+    "dados": "data/processed/classificacao/data.yaml",
+    "pesos": "runs/yolo-cls-kumc/weights/best.pt",
+    "dados_originais": "data/processed/classificacao/data.yaml",
+    "oversample": 1
+  },
+  "metricas": {
+    "box_map50": 0.8308541490103625,
+    "box_map50_95": 0.7019496187341441,
+    "seg_map50": 0.8614206941654139,
+    "seg_map50_95": 0.707145629173735,
+    "precisao": 0.7566403309213352,
+    "recall": 0.8558076181023861,
+    "por_classe": {
+      "non-neoplastic": {
+        "box_map50": 0.7214377144845707,
+        "box_map50_95": 0.5796246389091151,
+        "seg_map50": 0.7625848358720116,
+        "seg_map50_95": 0.5841333957137176
+      },
+      "neoplastic": {
+        "box_map50": 0.9402705835361541,
+        "box_map50_95": 0.8242745985591728,
+        "seg_map50": 0.9602565524588162,
+        "seg_map50_95": 0.8301578626337527
+      }
+    }
+  }
+}

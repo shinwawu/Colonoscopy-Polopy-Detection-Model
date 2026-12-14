@@ -1,0 +1,91 @@
+{
+  "nome": "resnet-classificacao-ampliada-os3",
+  "data": "2026-11-24T07:12:33",
+  "config": {
+    "modelo": "resnet-unet",
+    "classes": [
+      "nao_neoplasico",
+      "neoplasico"
+    ],
+    "n_classes": 3,
+    "encoder": "resnet34",
+    "pesos_encoder": "imagenet",
+    "fator_lr_encoder": 0.1,
+    "imgsz": 384,
+    "batch": 8,
+    "epocas_solicitadas": 100,
+    "lr": 0.001,
+    "seed": 42,
+    "patience": 25,
+    "workers": 4,
+    "drop_last": {
+      "train": true,
+      "val": false,
+      "test": false
+    },
+    "device": "cuda:0",
+    "amp": true,
+    "area_minima": 80,
+    "pesos_classe": [
+      0.21890857815742493,
+      1.166455626487732,
+      1.6146358251571655
+    ],
+    "pixels_classe_treino": [
+      1991829186,
+      70152183,
+      36612423
+    ],
+    "oversample": 3,
+    "deterministico": true,
+    "amostras_por_epoca": 14232,
+    "imagens_treino": 7526,
+    "media": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "desvio": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ],
+    "torch": "2.14.0+cu130",
+    "dados": "data/processed/classificacao",
+    "split_manifest_sha256": "62ce7bd58b374c7b6816f36cbf77c2c1907aea4ae5e4df27ac64f1118b66391e",
+    "epocas": 90,
+    "melhor_epoca": 65,
+    "split": "test",
+    "pesos": "runs/resnet-cls-kumc/weights/best.pt"
+  },
+  "metricas": {
+    "n_imagens": 100,
+    "n_nao_neoplasico": 38,
+    "dice_nao_neoplasico": 0.43113284813112007,
+    "mediana_dice_nao_neoplasico": 0.027169505271695052,
+    "iou_nao_neoplasico": 0.4021432075455258,
+    "n_neoplasico": 76,
+    "dice_neoplasico": 0.869630161047756,
+    "mediana_dice_neoplasico": 0.9502873388066023,
+    "iou_neoplasico": 0.8183095767326144,
+    "dice_macro": 0.6503815045894381,
+    "iou_macro": 0.61022639213907,
+    "n_classe_unica": 86,
+    "n_duas_classes": 14,
+    "acuracia_classe": 0.8488372093023255,
+    "matriz_classe": {
+      "nao_neoplasico": {
+        "nao_neoplasico": 14,
+        "neoplasico": 6,
+        "nada": 4
+      },
+      "neoplasico": {
+        "nao_neoplasico": 3,
+        "neoplasico": 59,
+        "nada": 0
+      }
+    },
+    "perda": 0.30855051872248834
+  },
+  "val_melhor_dice_macro": 0.6521689983087453
+}

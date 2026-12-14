@@ -1,0 +1,8 @@
+# Instale o torch primeiro, escolhendo a build da sua CUDA em pytorch.org.
+# As versoes abaixo sao as efetivamente usadas nos experimentos.
+torch==2.14.0
+torchvision==0.29.0
+ultralytics==8.4.146
+segmentation-models-pytorch==0.5.0
+opencv-python-headless==5.0.0.93
+numpy==2.5.3

@@ -1,0 +1,53 @@
+{
+  "modelo": "resnet-unet",
+  "classes": [
+    "nao_neoplasico",
+    "neoplasico"
+  ],
+  "n_classes": 3,
+  "encoder": "resnet34",
+  "pesos_encoder": "imagenet",
+  "fator_lr_encoder": 0.1,
+  "imgsz": 384,
+  "batch": 8,
+  "epocas_solicitadas": 100,
+  "lr": 0.001,
+  "seed": 42,
+  "patience": 25,
+  "workers": 4,
+  "drop_last": {
+    "train": true,
+    "val": false,
+    "test": false
+  },
+  "device": "cuda:0",
+  "amp": true,
+  "area_minima": 80,
+  "pesos_classe": [
+    0.19601225852966309,
+    1.7072938680648804,
+    1.0966938734054565
+  ],
+  "pixels_classe_treino": [
+    177631396,
+    2341368,
+    5674340
+  ],
+  "oversample": 3,
+  "deterministico": true,
+  "amostras_por_epoca": 1259,
+  "imagens_treino": 799,
+  "media": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "desvio": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "torch": "2.14.0+cu130",
+  "dados": "data/processed/classificacao",
+  "split_manifest_sha256": "5f4235b9916019f9f8fa455b80f82ddf9b045be9a825faccdd164ac910c4e752"
+}
